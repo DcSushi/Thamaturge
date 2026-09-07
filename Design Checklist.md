@@ -1,3 +1,19 @@
+# SPELLS
+ - zephyr strike but you can cast it on allies
+ - veigar cage
+ - water spell that does pierce dmg
+ - disc of light (functions like orianna ball basically)
+ - static misalignment - when the target is damaged, they may choose to spend reaction points to teleport to a tile up to 2 steps away. you may also choose for the teleportation to be random 
+ - difficult terrain spell
+ - empower/lessen gravity. affects fall damage, could interrupt attacks with projectile weapons passing thought it
+ - hellish rebuke (for elementalist. you choose to not receive mana from the attack, and deal damage back to the attacker with the mana they would have given you)
+ - sunder mind. (enemy can neutralize damage from sunder mind by paying mana equal to your concentration cost whenever you pay the concentration cost)
+ - grant consciousness
+ - 
+
+# WUYANG OVERWATCH
+ - primary fire and ult are really cool
+
 # BLOOD HUNTER (benimaru)
 
 # Morgot from elden ring summoning weapons brawler caster.

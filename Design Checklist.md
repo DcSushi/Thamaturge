@@ -11,6 +11,8 @@
  - grant consciousness
  - oriana ball esque spell
  - spells that act as healing but dont actually heal. like temp hp, or life transference, or damage redirection
+ - summoning spells that work much more functionally than in dnd
+ - 
 
 # WUYANG OVERWATCH
  - primary fire and ult are really cool

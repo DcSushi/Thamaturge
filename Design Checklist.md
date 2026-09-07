@@ -9,7 +9,8 @@
  - hellish rebuke (for elementalist. you choose to not receive mana from the attack, and deal damage back to the attacker with the mana they would have given you)
  - sunder mind. (enemy can neutralize damage from sunder mind by paying mana equal to your concentration cost whenever you pay the concentration cost)
  - grant consciousness
- - 
+ - oriana ball esque spell
+ - spells that act as healing but dont actually heal. like temp hp, or life transference, or damage redirection
 
 # WUYANG OVERWATCH
  - primary fire and ult are really cool

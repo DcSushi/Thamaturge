@@ -62,5 +62,9 @@
    * when a creature within 1 tile of you takes an action which does not target you, you may spend 2 reaction points to make a melee attack against them
          * if the attack hits, the target is flinched
     
-### 
+# TURN ORDER:
+   * turns take place with a set unit of measurement counting from 20 to 1. 200 (or more) initiative means that the character will play their turn at positions 20, and a character with 137 initiative would play at position 13.
+   * duration is tracked by the number of positions the effect will last for. if an effect will end on position 5, the effect will end before the turns on position 5 begin
+   * if a character is buffed or debuffed such that it changes their initiative, the turn order will be updated accordingly. debuffs will not result in a character almost immediately taking their turn again.
+   * buffs may result in a character taking multiple turns per cycle!
      

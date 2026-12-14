@@ -6,7 +6,7 @@
 
 3 weapon proficiencies
 
-+1 DV bonus, + AR bonus
++1 DV bonus, +1 AR bonus
 
 # LVL 1
 

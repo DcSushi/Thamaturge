@@ -10,6 +10,13 @@
 
 # LVL 1
 
+- Choose one:
+     - unarmored bonus: probably bonus HP on level up (including the level you take this feature)
+
+     - armored bonus: you gain less of a penalty for wearing medium or heavy armor
+
+# LVL 2
+
 ## Rage:
 - using an action point, you may enter a rage
 
@@ -19,9 +26,9 @@
 
 - you may only rage once per short rest, unless you fall below 30% hp, which will recharge your rage
 
-# LVL 2
+# LVL 3
 
-## Choice feature: Font of Rage
+## Choice feature: Font of Anger
 
 * Unending rage:
    - when you are enraged and fall to 0 hp, you stay up for 3 turns
@@ -29,7 +36,7 @@
  OR
  
 * Vengeful Haste:
-   - while raging you gain the following benefits:
+   - you gain the following benefits:
       - if you have 5 tiles of movement leftover, your DV increases by 2
       - your dash actions grant 3 tiles instead of 2
       - after moving at least 8 tiles in a turn, your next attack forces a hit creature to make a fortitude save equal to (8 + STR + barbarian level) or roll on the major injury table (broken or dismembered limbs typically)
@@ -44,7 +51,7 @@
       - all creatures have +1 accuracy against creatures other than yourself inside the storm
 
 
-# LVL 3
+# LVL 4
 
  ## Reckless attack:
  -On attack gain +5 armor pen give all opponents in melee range an opportunity attack with +4 accuracy 
@@ -52,6 +59,6 @@
  ## Warrior flesh:
  - you gain +2 to athletics and vitality checks
 
-# LVL 4
+# LVL 5
 
  - when you are struck by an attack, you gain 1 turn of duration on rage. if you have already been raging for 3 turns (counting the turn you begin raging) you gain temp hp (ill figure out the number later)

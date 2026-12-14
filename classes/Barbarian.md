@@ -17,7 +17,7 @@
 
 - when you rage you gain temporary HP equal to 6 times your barbarian level
 
-- rage ends when a turn passes where you did not attack, receive an attack, or spend 2 action points focusing your rage
+### this one is being moved to a later level - when you are struck by an attack, you gain 1 turn of duration on rage. if you have already been raging for 3 turns (counting the turn you begin raging) you gain temp hp (ill figure out the number later)
 
 - you may only rage once per short rest, unless you fall below 30% hp, which will recharge your rage
 

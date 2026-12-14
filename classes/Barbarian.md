@@ -6,7 +6,7 @@
 
 3 weapon proficiencies
 
-+1 DV bonus
++1 DV bonus, + AR bonus
 
 # LVL 1
 
@@ -54,3 +54,6 @@
  ## Warrior flesh:
  - you gain +2 to athletics and vitality checks
 
+# LVL 4
+
+ - when you are struck by an attack, you gain 1 turn of duration on rage. if you have already been raging for 3 turns (counting the turn you begin raging) you gain temp hp (ill figure out the number later)

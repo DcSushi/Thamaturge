@@ -50,7 +50,7 @@
 # LVL 3
 
  ## Reckless attack:
- - you may choose to gain +5 accuracy with melee weapons this turn, but lower your DV by 4 until the start of your next turn
+ -On attack gain +5 accuracy give attacked opponent an opportunity with +4 accuracy 
 
  ## Warrior flesh:
  - you gain +2 to athletics and vitality checks

@@ -26,8 +26,7 @@
 ## Choice feature: Font of Rage
 
 * Unending rage:
-   - when you are enraged and fall to 0 hp, you regain hp equal to 5 times your barbarian level once per short rest
-      for the next 3 turns after this, you deal 2 times your strength mod on weapon damage instead of once
+   - when you are enraged and fall to 0 hp, you stay up for 3 turns
      
  OR
  

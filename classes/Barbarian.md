@@ -50,7 +50,7 @@
 # LVL 3
 
  ## Reckless attack:
- -On attack gain +5 accuracy give attacked opponent an opportunity with +4 accuracy 
+ -On attack gain +5 armor pen give all opponents in melee range an opportunity attack with +4 accuracy 
 
  ## Warrior flesh:
  - you gain +2 to athletics and vitality checks

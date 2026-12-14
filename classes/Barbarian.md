@@ -11,7 +11,7 @@
 # LVL 1
 
 - Choose one:
-     - unarmored bonus: probably bonus HP on level up (including the level you take this feature)
+     - unarmored bonus: probably bonus HP (6?) on level up (including the level you take this feature)
 
      - armored bonus: you gain less of a penalty for wearing medium or heavy armor
 

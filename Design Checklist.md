@@ -12,7 +12,15 @@
  - oriana ball esque spell
  - spells that act as healing but dont actually heal. like temp hp, or life transference, or damage redirection
  - summoning spells that work much more functionally than in dnd
- - adaptive armor: upon taking physical damage, the buffed target gains resistance to the physical damage type they were hit with.
+ - adaptive armor: upon taking physical damage, the buffed target gains resistance to the physical damage type they were hit with. slash water whip
+ - flowing water (pierce damage)
+ - hydro pump (force damage)
+ - wet depuff (extra  effects from electric and cold damage)
+ - necrotic damage spell that does more damage against undead
+ - cold contact spell
+ - ice spell that does pierce damage
+ - earth bending
+ - wind displacement spells 
 
 
 ### characters/power fantasies that you cant do in dnd 5e:

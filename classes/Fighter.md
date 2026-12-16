@@ -8,14 +8,22 @@
 
 - # LVL 1 
 
-### Focus: 
+### Stance:
 
-   + with one action point you may give your next attack +6 accuracy 
+   + Use one action point to swap stances choose starting stance when you draw you weapon 
+
+   + Defensive Stance: +3 DV -Armor Pen
+     
+   + Aggressive Stance: +3 Armor Pen +2 Accuracy -4DV
 
 - # LVL 2 
 
-Action surge 
- + once per short rest gain three action points 
+### Lunge:
+
++Aggressive Stance: Lunge one open tile to an enemy make an attack with +1 Armor Pen
+
++Defensive Stance: Make an attack move one open tile away from attacked enemy 
+ 
 
 - # LVL 3 
 

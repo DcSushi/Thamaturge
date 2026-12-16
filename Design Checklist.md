@@ -15,7 +15,7 @@
  - adaptive armor: upon taking physical damage, the buffed target gains resistance to the physical damage type they were hit with. slash water whip
  - flowing water (pierce damage)
  - hydro pump (force damage)
- - wet depuff (extra  effects from electric and cold damage)
+ - wet debuff (extra effects from electric and cold damage)
  - necrotic damage spell that does more damage against undead
  - cold contact spell
  - ice spell that does pierce damage

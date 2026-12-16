@@ -25,10 +25,15 @@
 # LVL 1 (unfinished)
 
 ### extra sneaky maybe 
- 
-# LVL 2 (unfinished)
 
-## assassinininin
+ ## assassinininin
 
 - extra damage on enemies without line of site to YOU YOU YOU
-- 
+
+# LVL 2 (unfinished)
+
+## 
+
+-
+
+

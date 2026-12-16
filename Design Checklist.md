@@ -56,6 +56,10 @@ HOW THE HELL DOES ATTACKING SOMEONE WORK
 dodge value first, attack hits, roll damage.
 
 then armor value reduces damage based on damage type.
-18) nerves: if you took melee damage last turn, you have a penalty to accuracy rolls, and have slightly increased mana costs. -mid bonus
-19) vampire penalties: for every 6 seconds in which you are exposed to sunlight, you take 1d4 damage per your total level. Proper attire can mitigate this but while wearing it you have reduced agility.
+
+### origin feats:
+
+nerves: if you took melee damage last turn, you have a penalty to accuracy rolls, and have slightly increased mana costs. -mid bonus
+    
+vampire penalties: for every 6 seconds in which you are exposed to sunlight, you take 1d4 damage per your total level. Proper attire can mitigate this but while wearing it you have reduced agility.
 

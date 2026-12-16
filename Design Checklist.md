@@ -42,8 +42,6 @@
 ### checklist
 
 - update classes to abandon signature spellcasting, mentions of HP as mana, and cantrips
-
-- dex weapons add dmg equal to overkill accuracy
   
 - str weapons add 1d4 per str mod for every 5 overkill accuracy
   

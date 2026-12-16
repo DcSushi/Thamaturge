@@ -1,18 +1,3 @@
-# barbarian overhaul
- - 
-
-
-
-
-
-
-
-
-
-
-
-
-
 # SPELLS
  - zephyr strike but you can cast it on allies
  - veigar cage
@@ -27,21 +12,8 @@
  - oriana ball esque spell
  - spells that act as healing but dont actually heal. like temp hp, or life transference, or damage redirection
  - summoning spells that work much more functionally than in dnd
- - 
+ - adaptive armor: upon taking physical damage, the buffed target gains resistance to the physical damage type they were hit with.
 
-# WUYANG OVERWATCH
- - primary fire and ult are really cool
-
-# BLOOD HUNTER (benimaru)
-
-# Morgot from elden ring summoning weapons brawler caster.
-  - aphelios from league
-  - 
-
-# buff/utility caster akin to bard but like not bard. (buff spells are lacking flavor, potency, creativity)
-  - perhaps add an archetype to witch?
-
-# evelyn league of legends
 
 ### characters/power fantasies that you cant do in dnd 5e:
   - stance changing akin to kayne
@@ -56,7 +28,7 @@
   - perfect cell ballin
   - telikinetic brawler
   - hemomancer
-  - 
+  - morgot or aphelios (weapon summoner/brawler)
 
 ### checklist
 
@@ -71,10 +43,6 @@
 CLASS FEATURES
 
 rogue: bonus accuracy against debuffed targets. stacks for each unique debuff.
-
-SPELLS 
-
-adaptive armor: buffed creature gains high armor based reduction to the last damage type which the buffed creature recieved.
 
 HOW THE HELL DOES ATTACKING SOMEONE WORK
 

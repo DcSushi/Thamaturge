@@ -20,7 +20,8 @@
  - cold contact spell
  - ice spell that does pierce damage
  - earth bending
- - wind displacement spells 
+ - wind displacement spells
+ - light magic 
 
 
 ### characters/power fantasies that you cant do in dnd 5e:

@@ -7,7 +7,7 @@
 10 mana per level
 
 # LVL 1
-something of a signature spell or something
+##something of a signature spell or something
 
 
 # LVL 2

@@ -26,4 +26,4 @@
 | arachnid | 7 tiles | 2d4 +2 vitality | makes one free opportunity attack per turn, applies poison on hit (1d4 poison damage per ranger level at start of creatures turn)| 1d4 + 3 | +6 | +3 | +5 |
 
 # LVL 2 
-synchronized attack
+Synchronized attack: used 3 action points and 2 of your companion to attack the same target at the same time + 2 accuracy to YOUR attack

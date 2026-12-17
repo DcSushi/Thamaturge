@@ -12,20 +12,30 @@
 
    + Use one action point to swap stances choose starting stance when you draw you weapon 
 
-   + Defensive Stance: +3 DV -3 Armor Pen
+   + Defensive Stance: +3 DV -3 armor Pen
      
-   + Aggressive Stance: +3 Armor Pen +2 Accuracy -4DV
+   + Aggressive Stance: +3 armor Pen +2 accuracy -4DV
 
 - # LVL 2 
 
 ### Lunge:
 
-+ Aggressive Stance: Lunge one open tile to an enemy make an attack with +1 Armor Pen
++ Aggressive Stance: Lunge one open tile to an enemy make an attack with +1 armor Pen
 
 + Defensive Stance: Make an attack move one open tile away from attacked enemy 
  
 
 - # LVL 3 
 
-- ### DO A FLIP
+- ## Choice Feature:
+
+- EN GUARD: If only one enemy is within three tiles of you gain +2 DV +2 accuracy
+
+- Flow State: + 1 accuracy on you next attack every time you avoid an attack
+
+- Final Stand: +5 strength when below 50% HP
+
+
+ - # LVL 4
+
 

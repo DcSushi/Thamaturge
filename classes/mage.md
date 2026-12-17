@@ -10,7 +10,7 @@
 
 + Rushed Cast: -1 Action cost +5 mana cost per spell level
 
-+ 
+ 
 
 
 # LVL 2

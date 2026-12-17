@@ -12,7 +12,7 @@
 
    + Use one action point to swap stances choose starting stance when you draw you weapon 
 
-   + Defensive Stance: +3 DV -Armor Pen
+   + Defensive Stance: +3 DV -3 Armor Pen
      
    + Aggressive Stance: +3 Armor Pen +2 Accuracy -4DV
 

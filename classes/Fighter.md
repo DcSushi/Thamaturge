@@ -29,7 +29,7 @@
 
 - ## Choice Feature:
 
-- EN GUARD: If only one enemy is within three tiles of you gain +2 DV +2 accuracy
+- EN GUARD: If only one creature is within three tiles of you gain +2 DV +2 accuracy
 
 - Flow State: + 1 accuracy on you next attack every time you avoid an attack
 

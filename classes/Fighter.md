@@ -38,6 +38,9 @@
 
 - # LVL 4
 
-- move speed or something idk rn
+- +1 tile of move speed
 
 
+- # LVL 5
+
+- 

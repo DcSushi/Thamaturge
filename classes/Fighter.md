@@ -36,6 +36,6 @@
 - Final Stand: +5 strength when below 50% HP
 
 
- - # LVL 4
+- # LVL 4
 
 

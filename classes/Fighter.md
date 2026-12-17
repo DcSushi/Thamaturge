@@ -20,12 +20,12 @@
 
 ### Lunge:
 
-+Aggressive Stance: Lunge one open tile to an enemy make an attack with +1 Armor Pen
++ Aggressive Stance: Lunge one open tile to an enemy make an attack with +1 Armor Pen
 
-+Defensive Stance: Make an attack move one open tile away from attacked enemy 
++ Defensive Stance: Make an attack move one open tile away from attacked enemy 
  
 
 - # LVL 3 
 
-- ### 
+- ### DO A FLIP
 

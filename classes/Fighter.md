@@ -31,7 +31,9 @@
 
 - EN GUARD: If only one creature is within three tiles of you, gain +2 DV +2 accuracy
 
-- Flow State: + 1 accuracy on your next attack every time you avoid an attack ### this one is under watch for power level (snowballing with high DV)
+- Flow State: + 1 accuracy on your next attack every time you avoid an attack.
+
+     - this one is under watch for power level (snowballing with high DV)
 
 - Final Stand: +5 strength when below 50% HP
 

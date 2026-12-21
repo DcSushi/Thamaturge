@@ -10,7 +10,7 @@
 
 ### Stance:
 
-   + Use one action point to swap stances choose starting stance when you draw you weapon 
+   + Use one action point to swap stances. Choose a starting stance when you draw your weapon 
 
    + Defensive Stance: +3 DV -3 AP
      
@@ -22,7 +22,7 @@
 
 + Aggressive Stance: Lunge one open tile to an enemy make an attack with +1 armor Pen
 
-+ Defensive Stance: Make an attack move one open tile away from attacked enemy 
++ Defensive Stance: Make an attack, and move up to one tile backwards (the 3 hexes 180 degrees from where your attack was aimed)
  
 
 - # LVL 3 

@@ -12,9 +12,9 @@
 
    + Use one action point to swap stances choose starting stance when you draw you weapon 
 
-   + Defensive Stance: +3 DV -3 armor Pen
+   + Defensive Stance: +3 DV -3 AP
      
-   + Aggressive Stance: +3 armor Pen +2 accuracy -4DV
+   + Aggressive Stance: +3 AP +2 accuracy -4 DV
 
 - # LVL 2 
 
@@ -42,5 +42,8 @@
 
 
 - # LVL 5
+### improved stances:
 
-- 
+ + Aggressive Stance: +4 AP +2 accuracy -3 DV
+
+ + Defensive Stance: +4 DV -3 AP

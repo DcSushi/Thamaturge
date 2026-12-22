@@ -5,11 +5,11 @@
 |Lvl|skill points|attribute points|unique|accuracy bonus|origin points|
 |---|---|---|---|---|---|
 |1| 4 | none | none | 3 ||
-|2| 2 |  | none | 3 ||
-|3| 2 |  | none | 4 ||
-|4| 3 |  | none | 4 ||
+|2| 2 | +1 free | none | 3 ||
+|3| 2 | none | none | 4 |+4|
+|4| 3 | +1 all | none | 4 ||
 |5| 3 | none | +1 action point | 5 ||
-|6| 3 | coinflip every attribute | none | 5 ||
+|6| 3 | +1 free | none | 5 |+3|
 |7|3||||
 |8|4||||
 |9|4||||

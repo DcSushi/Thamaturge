@@ -51,4 +51,7 @@ Str 10, Agi 15, For 12, Min 11, Wil 13, Atu 12 <--- final stats for level 1
   - 23 + (8) + 4 = 35 HP at level two
 + VERY IMPORTANT: if you gain vitality later on, make sure to add the appropriate HP for every level youve gained
 
-     
+# Alternate Rules (if you dont like RNG in character creation and HP)
+
+- point based stat system goes here
+- 

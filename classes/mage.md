@@ -14,3 +14,12 @@
 
 
 # LVL 2
+
+
++ Spell creation
+
++ Damage Type
+
++ Targeted or AOE
+
++ 

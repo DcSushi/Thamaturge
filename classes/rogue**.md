@@ -30,7 +30,7 @@
 
  ## assassinininin
 
-- extra damage on enemies without line of site to YOU YOU YOU
+- Add +7 AP to your sneak attack
 
 # LVL 2 (unfinished)
 

@@ -19,6 +19,27 @@
 
 ## choice feature
 
+feature that gives you a free hexbolt effect that deals psychic dmg to targets affected by your debuffing spells
+
+
+# LVL 2: 
+
+## hex drain
+
+for every hex which you are currently concentrating on, your spells cost 1 less mana, down to a minimum of 0. concentration costs are unaffected.
+
+# LVL 3:
+
+when a creature of medium size or larger who was hexxed by you dies, roll 1d6 4 times. the values of each roll are stored and may be added to any roll any creature makes, or subtracted from any roll any creature makes if you use a free reaction to target them during or just after their roll.
+
+
+
+
+
+
+other features checklist
+
+
 ### hexblade: 
 
  + When you land a melee attack, you may expend additional action points equal to another spell's action cost minus 1 to instantly cast the spell on the struck creature.
@@ -47,13 +68,3 @@
 | arachnid | 10 tiles | 2d4 +2 vitality | makes one free opportunity attack per turn, applies poison on hit (1d4 poison damage per ranger level at start of creatures turn)| 1d4 + 3 | +6 | +4 | +3 |
 
 your hex beast will gain a buff opposite and equal to any debuffs you apply if applicable. (reductions to stats result in an improvement to stats, stuns result in 2 consecutive turns on the beasts next turn, etc)
-
-# LVL 2: 
-
-## hex drain
-
-for every hex which you are currently concentrating on, your spells cost 1 less mana, down to a minimum of 0. concentration costs are unaffected.
-
-# LVL 3:
-
-when a creature of medium size or larger who was hexxed by you dies, roll 1d6 4 times. the values of each roll are stored and may be added to any roll any creature makes, or subtracted from any roll any creature makes if you use a free reaction to target them during or just after their roll.

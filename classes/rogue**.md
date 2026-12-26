@@ -34,7 +34,7 @@
 
 # LVL 2 
 
-- your sneak attacks force the enemy to make a toughness save equal to your (your total level + your agi mod + 10) or roll for a minor injury (unique table of outcomes depending on the damage types dealt. look in "Core rules/injuries"
+- your sneak attacks force the enemy to make a toughness save equal to (your total level + your agi mod + 10) or roll for a minor injury (unique table of outcomes depending on the damage types dealt. look in "Core rules/injuries"
   
 # LVL 3 
 

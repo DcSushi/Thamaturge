@@ -41,13 +41,13 @@
 Choice feature:
 
 - sleight of hand feature
- - cheaper action costs for pulling items out of inventory and using them
+  - cheaper action costs for pulling items out of inventory and using them
 
 - sneaky feature
- - stealth really good in combat
+  - stealth really good in combat
 
 - distraction feature
- - distract really good
+  - distract really good
 
 
 

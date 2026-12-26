@@ -51,7 +51,7 @@ Choice feature:
 
 # LVL 4
 
--no move speed penalty when sneaking
+- no move speed penalty when sneaking
 
 # LVL 5
 

@@ -55,6 +55,13 @@ Choice feature:
 
 # LVL 5
 
+Choice feature:
+
+- deception bonus (skill points invested in deception are worth double?)
+
+- debuff on sneak attack (perception penalty, bleeding, movespeed reduction. to be determined)
+
+- some other vaguely supporting feature to be added later
 
 
 

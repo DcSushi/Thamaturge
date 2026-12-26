@@ -41,7 +41,7 @@
 Choice feature:
 
 - sleight of hand feature
-  - cheaper action costs for pulling items out of inventory and using them
+  - cheaper action costs for pulling items out of inventory and using them (costs 0 instead of 1 generally)
 
 - sneaky feature
   - stealth really good in combat

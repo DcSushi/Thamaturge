@@ -26,8 +26,6 @@
 
 # LVL 1 
 
-### extra sneaky maybe 
-
  ## assassinininin
 
 - Add +7 AP to your sneak attack

@@ -49,5 +49,13 @@ Choice feature:
 - distraction feature
   - distract really good
 
+# LVL 4
+
+-no move speed penalty when sneaking
+
+# LVL 5
+
+
+
 
 

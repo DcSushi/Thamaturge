@@ -40,10 +40,11 @@ signature ritual:
 
 2: voodoo doll type thing
 
-3: 
+3: make em real angry grrrrrr and they like lash out at their friends and might attack allies in combat
 
-4:
+4: love spell/charm 
 
+in order to perform these rituals you must have a piece of something which often occupies the target's mind (a piece of their weapon if they are a soldier, something w/ sentimental value, etc. must be a specific item. if its a weapon it must be THEIR weapon, and if they're a hunter then it cant be just any deer.), and a small piece of their body (small vial of blood, strand of hair, etc).
 
 
 

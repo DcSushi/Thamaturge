@@ -31,7 +31,18 @@ you can learn tier 2 spells :P
 
 # LVL 4:
 
+signature ritual:
 
+- theres like 3 or 4 ritual spells unique to this feature. not found elsewhere. 
+    - you can only have one prepared at a time (preparing a spell is like learning a spell, only temporary). you may swap which of the rituals you have prepared once a week
+
+1: scrying type thing
+
+2: voodoo doll type thing
+
+3: 
+
+4:
 
 
 

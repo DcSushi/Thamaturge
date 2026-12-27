@@ -4,7 +4,7 @@
 
 +1 DV bonus
 
-10 mana per level
+10 mana per level (20 mana at lvl 1)
 
 |Lvl|features|upgrades|spells known|
 |---|---|---|---|
@@ -44,7 +44,7 @@ signature ritual:
 
 4: love spell/charm 
 
-in order to perform these rituals you must have a piece of something which often occupies the target's mind (a piece of their weapon if they are a soldier, something w/ sentimental value, etc. must be a specific item. if its a weapon it must be THEIR weapon, and if they're a hunter then it cant be just any deer.), and a small piece of their body (small vial of blood, strand of hair, etc).
+in order to perform these rituals you must have a small piece of their body (small vial of blood, strand of hair, etc).
 
 
 

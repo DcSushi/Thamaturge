@@ -29,6 +29,8 @@ for every hex which you are currently concentrating on, your spells cost 1 less 
 
 you can learn tier 2 spells :P
 
+# LVL 4:
+
 
 
 

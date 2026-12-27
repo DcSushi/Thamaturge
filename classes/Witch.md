@@ -46,5 +46,11 @@ signature ritual:
 
 in order to perform these rituals you must have a small piece of their body (small vial of blood, strand of hair, etc).
 
+# LVL 5
+
+you get a lil purple.
+
+you also learn tier 3 spells.
+
 
 

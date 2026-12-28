@@ -16,12 +16,16 @@
 
 # LVL 2:
 
++  Rushed Cast: -1 Action cost +5 mana cost per spell level
+
 # LVL 3:
 
 - LVL 2 spells
 
 # LVL 4:
 
-+ Rushed Cast: -1 Action cost +5 mana cost per spell level
++ Spell creation upgrade
 
 # LVL 5:
+
+- LVL 3 spells

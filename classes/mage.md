@@ -14,9 +14,11 @@
 
 + Targeted or AOE
 
-# LVL 2
+# LVL 2:
 
 # LVL 3:
+
+- LVL 2 spells
 
 # LVL 4:
 

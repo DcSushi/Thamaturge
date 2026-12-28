@@ -37,7 +37,7 @@
 # NATURAL/PROSTHETIC WEAPONS
 | baseline stats | damage | features | hands | finesse? | 
 | --- | --- | --- | --- | --- |
-| natural melee | 2d6 + STR or 2d6 (finesse) | versatile (3d6 + STR) | any. could be teeth | either |
+| natural melee | 2d6 + STR | versatile (3d6 + STR) (claws which manifest on both hands might not receive this ability. ask your GM) | any. could be teeth | yep |
 
 | Upgrade | effects | requirements/cost |
 | --- | --- | --- |

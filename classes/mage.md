@@ -2,19 +2,11 @@
 
 5 tile speed
 
-+1 DV bonus
++2 DV bonus
 
 10 mana per level
 
 # LVL 1
-
-+ Rushed Cast: -1 Action cost +5 mana cost per spell level
-
- 
-
-
-# LVL 2
-
 
 + Spell creation
 
@@ -22,4 +14,10 @@
 
 + Targeted or AOE
 
-+ 
+# LVL 2
+
+# LVL 3:
+
+# LVL 4:
+
++ Rushed Cast: -1 Action cost +5 mana cost per spell level

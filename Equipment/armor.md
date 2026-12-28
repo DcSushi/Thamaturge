@@ -1,4 +1,4 @@
-| armor | requirements | penalties | bonuses | armor value |
+| armor | requirements | penalties | bonuses | defensive stats |
 | --- | --- | --- | --- | --- |
 | street wear | none | none | none | +0 DV |
 | enchanted cloth | none | none | none | +1 DV |

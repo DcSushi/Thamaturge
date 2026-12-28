@@ -1,11 +1,11 @@
 # MELEE WEAPONS
 | weapon | damage | attributes | hands | finesse? |
 | --- | --- | --- | --- | --- |
-| maul | 4d6 + STR bludgeoning | [Crusher](): | 2 | no |
-| dagger | 3d4 slashing | [Swift]() | 1 | yes |
-| straightsword | 2d6 + STR slashing | [Versatile]() (4d6 + STR) | versatile | both |
-| shortsword | 2d6 + STR slashing | [Parry]() | 1 | both |
-| cleaver | 3d4 + STR slashing | [Armor Cleave](): (2 + STR) Damage ignores armor of X or less, and ignores (STR) armor if armor is (X+1) or higher | 1 | no |
+| maul | 4d6 + STR bludgeoning | [Crusher](): | 2 | 
+| dagger | 3d4 slashing | [Swift]() | 1 | 
+| straightsword | 2d6 + STR slashing | [Versatile]() (4d6 + STR) | versatile | 
+| shortsword | 2d6 + STR slashing | [Parry]() | 1 | 
+| cleaver | 3d4 + STR slashing | [Armor Cleave](): (2 + STR) Damage ignores armor of X or less, and ignores (STR) armor if armor is (X+1) or higher | 1 | 
 
 # RANGED WEAPONS
 
@@ -15,13 +15,13 @@
     * (you can shoot before moving with no penalty)
 * ### Steady aim: You use one action to enhance the accuracy of your next shot before the start of your next turn by 2
   
-| weapon | damage | attributes | hands | finesse? |
-| --- | --- | --- | --- | --- |
-| shortbow | 2d8 piercing | [agile]() | 2 | yes |
-| longbow | 2d8 piercing + str | [hefty]() | 2 | yes |
-| long rifle | 16 piercing | [loaded]() (2 AP) 1 round magazine | 2 | yes |
-| revolver | 10 piercing | [loaded]() (1 AP for 2 rounds) 6 round magazine  | 1 | yes |
-| pocket pistol | 7 piercing | [loaded]() 7 round magazine, 2 action reload, [agile]()  | 1 | yes |
+| weapon | damage | attributes | hands | 
+| --- | --- | --- | --- | 
+| shortbow | 2d8 piercing | [agile]() | 2 | 
+| longbow | 2d8 piercing + str | [hefty]() | 2 | 
+| long rifle | 16 piercing | [loaded]() (2 AP) 1 round magazine | 2 |
+| revolver | 10 piercing | [loaded]() (1 AP for 2 rounds) 6 round magazine  | 1 | 
+| pocket pistol | 7 piercing | [loaded]() 7 round magazine, 2 action reload, [agile]()  | 1 |
 
 # SHIELDS
 
@@ -35,9 +35,9 @@
 |  |  |  |  |  
 
 # NATURAL/PROSTHETIC WEAPONS
-| baseline stats | damage | features | hands | finesse? | 
-| --- | --- | --- | --- | --- |
-| natural melee | 2d6 + STR | versatile (3d6 + STR) (claws which manifest on both hands might not receive this ability. ask your GM) | any. could be teeth | yep |
+| baseline stats | damage | features | hands | 
+| --- | --- | --- | --- | 
+| natural melee | 2d6 + STR | versatile (3d6 + STR) (claws which manifest on both hands might not receive this ability. ask your GM) | any. could be teeth | 
 
 | Upgrade | effects | requirements/cost |
 | --- | --- | --- |

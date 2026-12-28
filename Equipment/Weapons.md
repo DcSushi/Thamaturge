@@ -2,7 +2,8 @@
 | weapon | damage | attributes | hands | 
 | --- | --- | --- | --- | 
 | maul | 4d6 + STR bludgeoning | [Crusher](): | 2 | 
-| dagger | 3d4 slashing | [Swift]() | 1 | 
+| dagger | 3d4 + STR slashing | [Swift]() | 1 | 
+| stilleto | 3d4 + STR piercing | [Swift]() | 1 | 
 | straightsword | 2d6 + STR slashing | [Versatile]() (4d6 + STR) | versatile | 
 | shortsword | 2d6 + STR slashing | [Parry]() | 1 | 
 | cleaver | 3d4 + STR slashing | [Armor Cleave](): (2 + STR) Damage ignores armor of X or less, and ignores (STR) armor if armor is (X+1) or higher | 1 | 

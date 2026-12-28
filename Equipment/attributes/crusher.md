@@ -1,2 +1,2 @@
-* when dealing damage with this weapon, add your strength modifier an additional time
-* however, this weapon does not gain damage from excess accuracy
+* landing a crit with this weapon guarantees a minor injury on the hit creature (roll for an injury based on the weapon's damage type)
+* opportunity attacks with this weapon have -2 accuracy

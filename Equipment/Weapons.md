@@ -16,13 +16,13 @@
     * (you can shoot before moving with no penalty)
 * ### Steady aim: You use one action to enhance the accuracy of your next shot before the start of your next turn by 2
   
-| weapon | damage | attributes | hands | 
-| --- | --- | --- | --- | 
-| shortbow | 2d8 piercing | [agile]() | 2 | 
-| longbow | 2d8 piercing + str | [hefty]() | 2 | 
-| long rifle | 16 piercing | [loaded]() (2 AP) 1 round magazine | 2 |
-| revolver | 10 piercing | [loaded]() (1 AP for 2 rounds) 6 round magazine  | 1 | 
-| pocket pistol | 7 piercing | [loaded]() 7 round magazine, 2 action reload, [agile]()  | 1 |
+| weapon | damage | requirements | attributes | hands | 
+| --- | --- | --- | --- | --- | 
+| shortbow | 2d8 piercing | 9 STR |[agile]() | 2 | 
+| longbow | 2d8 piercing + str | 13 STR |[hefty]() | 2 | 
+| long rifle | 16 piercing | 11 STR |[loaded]() (2 AP) 1 round magazine | 2 |
+| revolver | 10 piercing | NA |[loaded]() (1 AP for 2 rounds) 6 round magazine  | 1 | 
+| pocket pistol | 7 piercing | NA |[loaded]() 7 round magazine, 2 action reload, [agile]()  | 1 |
 
 # SHIELDS
 

@@ -1,4 +1,4 @@
-2 mana
+3 mana
 
 1 action point
 

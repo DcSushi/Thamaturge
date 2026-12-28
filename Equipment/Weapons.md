@@ -14,7 +14,8 @@
 
 * ### Movement penalty: After moving, future ranged attack rolls recieve a -2 to accuracy. This is removed at start of next turn
     * (you can shoot before moving with no penalty)
-* ### Steady aim: You use one action to enhance the accuracy of your next shot before the start of your next turn by 2. Can be stacked to a total of +4 accuracy.
+* ### Steady aim: You use one action to enhance the accuracy of your next shot before the start of your next turn by 2.
+   * Can be stacked to a total of +4 accuracy.
   
 | weapon | damage | requirements | attributes | hands | 
 | --- | --- | --- | --- | --- | 

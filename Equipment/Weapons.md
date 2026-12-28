@@ -1,7 +1,7 @@
 # MELEE WEAPONS
 | weapon | damage | attributes | hands | 
 | --- | --- | --- | --- | 
-| maul | 4d6 + STR bludgeoning | [Crusher](): | 2 | 
+| maul | 4d6 + STR bludgeoning | [Crusher]() | 2 | 
 | dagger | 3d4 + STR slashing | [Swift]() | 1 | 
 | stilleto | 3d4 + STR piercing | [Swift]() | 1 | 
 | straightsword | 2d6 + STR slashing | [Versatile]() (4d6 + STR) | versatile | 

@@ -6,7 +6,7 @@
 | stilleto | 3d4 + STR piercing | [Swift]() | 1 | 
 | straightsword | 2d6 + STR slashing | [Versatile]() (4d6 + STR) | versatile | 
 | shortsword | 2d6 + STR slashing | [Parry]() | 1 | 
-| cleaver | 3d4 + STR slashing | [Armor Cleave](): (2 + STR) Damage ignores armor of X or less, and ignores (STR) armor if armor is (X+1) or higher | 1 | 
+| cleaver | 3d4 + STR slashing | [Armor Cleave](): X = 2 + STR. Damage ignores armor of X or less, and ignores (STR) armor if armor is higher than X | 1 | 
 
 # RANGED WEAPONS
 
